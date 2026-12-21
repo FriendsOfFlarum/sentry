@@ -88,6 +88,6 @@
         "flarum/phpstan": "^2.0.0",
         "flarum/testing": "^2.0.0"
     },
-    "minimum-stability": "beta",
+    "minimum-stability": "dev",
     "prefer-stable": true
 }
